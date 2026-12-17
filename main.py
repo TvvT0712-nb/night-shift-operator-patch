@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Night Shift Operator: retro-futuristic mission patch.
+"""Night Shift Operator patch: retro-future mission badge, drawn in code.
 
 A single-file, standard-library-only program that draws one original
 mission patch for an autonomous night-shift AI operator and writes it
